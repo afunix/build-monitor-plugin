@@ -36,6 +36,22 @@
   text-wrap: nowrap;
 }
 
+html.bm-force-dark-mode {
+  color-scheme: dark;
+
+  --background: #1d1d1f;
+  --card-background: #2c2c2e;
+  --text-color: #f0f0f0;
+  --text-color-secondary: #9a9a9a;
+  --input-border: rgba(255, 255, 255, 0.15);
+  --input-border-hover: rgba(255, 255, 255, 0.3);
+
+  #page-body {
+    background: var(--background);
+    color: var(--text-color);
+  }
+}
+
 .bm-credit {
   color: var(--text-color-secondary);
   font-size: var(--font-size-sm);

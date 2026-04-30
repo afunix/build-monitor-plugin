@@ -22,6 +22,8 @@ const OutsideButtonWithDropdown = ({ amountOfJobs }: OptionsButtonProps) => {
     setColorBlindMode,
     showBadges,
     setShowBadges,
+    forceDarkMode,
+    setForceDarkMode,
     reset,
     isResettable,
   } = useUserPreferences();
@@ -90,6 +92,13 @@ const OutsideButtonWithDropdown = ({ amountOfJobs }: OptionsButtonProps) => {
                     id="settings-color-blind-mode"
                     value={colorBlindMode}
                     setValue={(e) => setColorBlindMode(e)}
+                    disabled={controlsEnabled}
+                  />
+                  <Checkbox
+                    label={"Force dark mode"}
+                    id="settings-force-dark-mode"
+                    value={forceDarkMode}
+                    setValue={(e) => setForceDarkMode(e)}
                     disabled={controlsEnabled}
                   />
                 </div>,
